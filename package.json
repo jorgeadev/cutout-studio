@@ -64,7 +64,7 @@
 		"postcss": "8.5.30",
 		"tailwindcss": "4.3.3",
 		"typescript": "7.0.2",
-		"vite": "8.3.4",
+		"vite": "8.3.7",
 		"vitest": "5.0.3"
 	}
 }
